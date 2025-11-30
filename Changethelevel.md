@@ -3,7 +3,7 @@
 To change the level open the dev console and go to console and type:
 
 ```
-allow paste
+allow pasting
 ```
 
 after that paste this:
